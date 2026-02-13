@@ -1,0 +1,76 @@
+{
+    "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+    "name": "mafia-detective",
+
+    "permissions": {
+        "http": {
+            "enable": true,
+            "domains": [
+                "generativelanguage.googleapis.com",
+                "api.openai.com"
+            ]
+        },
+        "reddit": {
+            "enable": true
+        },
+        "redis": true
+    },
+
+    "post": {
+        "dir": "dist/client",
+        "entrypoints": {
+            "default": {
+                "inline": true,
+                "entry": "splash.html"
+            },
+            "game": {
+                "entry": "game.html"
+            }
+        }
+    },
+
+    "server": {
+        "dir": "dist/server",
+        "entry": "index.cjs"
+    },
+
+    "blocks": {
+        "entry": "src/main.ts"
+    },
+
+    "menu": {
+        "items": [
+            {
+                "label": "Create a new post",
+                "description": "Launch Mafia Detective",
+                "location": "subreddit",
+                "forUserType": "moderator",
+                "endpoint": "/internal/menu/post-create"
+            },
+            {
+                "label": "Example form",
+                "description": "Show a simple form",
+                "location": "subreddit",
+                "forUserType": "moderator",
+                "endpoint": "/internal/menu/example-form"
+            }
+        ]
+    },
+
+    "forms": {
+        "exampleForm": "/internal/form/example-submit"
+    },
+
+    "triggers": {
+        "onAppInstall": "/internal/triggers/on-app-install"
+    },
+
+    "scripts": {
+        "dev": "vite build --watch",
+        "build": "vite build"
+    },
+
+    "dev": {
+        "subreddit": "mafia_detective_dev2"
+    }
+}

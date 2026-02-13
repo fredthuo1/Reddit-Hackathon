@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+dist
+.env
+.vs/
+bin/
+obj/
+*.user
+*.suo
+

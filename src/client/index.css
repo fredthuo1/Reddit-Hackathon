@@ -1,0 +1,101 @@
+/* src/client/index.css */
+
+:root {
+    color-scheme: dark;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(1200px 600px at 20% 0%, rgba(255,80,80,0.10), transparent 55%), radial-gradient(900px 500px at 100% 30%, rgba(255,170,70,0.08), transparent 55%), #07090d;
+    color: #f3f4f6;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.10);
+    border-radius: 999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.03);
+}
+
+.card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 14px;
+}
+
+.btn {
+    border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(255,255,255,0.06);
+    color: white;
+    border-radius: 12px;
+    padding: 10px 12px;
+    cursor: pointer;
+}
+
+    .btn:hover {
+        background: rgba(255,255,255,0.10);
+    }
+
+.btnPrimary {
+    border-color: rgba(255,80,80,0.45);
+    background: rgba(255,80,80,0.18);
+}
+
+    .btnPrimary:hover {
+        background: rgba(255,80,80,0.26);
+    }
+
+.pill {
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 12px;
+    border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.04);
+}
+
+.input {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(0,0,0,0.25);
+    color: white;
+    padding: 10px 12px;
+    outline: none;
+}
+
+    .input:focus {
+        border-color: rgba(255,80,80,0.55);
+    }
+
+.smallMuted {
+    font-size: 12px;
+    opacity: 0.72;
+}
+
+.hstack {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.vstack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
